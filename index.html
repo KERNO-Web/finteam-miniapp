@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light">
-  <title>Остров жетонов</title>
+  <title>Тренировка к турниру</title>
   <link rel="icon" href="data:,">
   <meta http-equiv="Cache-Control" content="no-cache">
   <!-- Telegram держит страницу в кэше: если файл сборки не нашёлся (после перезалива), один раз грузим страницу заново -->
@@ -13,14 +13,14 @@
       var t = e.target, u = t && (t.src || t.href);
       if (!u || u.indexOf('/assets/') < 0) return;
       try { if (sessionStorage.getItem('fm_reload')) return; sessionStorage.setItem('fm_reload', '1'); } catch (_) {}
-      location.replace(location.pathname + '?r=' + Date.now() + location.hash);
+      location.replace(location.pathname + (location.search ? location.search + '&' : '?') + 'r=' + Date.now() + location.hash);
     }, true);
   </script>
   <!-- единственный внешний запрос: официальный скрипт Telegram Mini Apps -->
   <script src="https://telegram.org/js/telegram-web-app.js?59"></script>
-  <script type="module" crossorigin src="./assets/index-CznCh264.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bn4zmHe3.css">
-</head>
+  <script type="module" crossorigin src="./assets/index-LH7lKpE1.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-hAGgZSFt.css">
+<style>html,body,#app{background:#d12911!important}</style></head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="sprite"></defs></svg>
   <div id="app"></div>
